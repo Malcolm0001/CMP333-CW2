@@ -1,0 +1,90 @@
+﻿@model EMSRMS.Models.MaintenanceRequest
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>MaintenanceRequest</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.EquipmentName)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.EquipmentName)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.AssetID)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.AssetID)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Location)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Location)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.FaultDescription)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.FaultDescription)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.PriorityLevel)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.PriorityLevel)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.RequestDate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.RequestDate)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MaintenanceStatus)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MaintenanceStatus)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.AssignedTechnician)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.AssignedTechnician)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ContactEmail)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ContactEmail)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.ID }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
